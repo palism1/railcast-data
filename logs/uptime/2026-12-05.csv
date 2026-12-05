@@ -32,3 +32,14 @@ run_started_at,cron_lag_s,agency,feed,status,http_status,bytes,latency_ms,feed_t
 2026-12-05T17:54:07Z,247,mta,mta-alerts,ok,200,418009,386,1796491011,2238,184,,1
 2026-12-05T17:54:07Z,247,njt,njt-rail,skipped,,0,0,,,0,no NJT credentials,0
 2026-12-05T17:54:07Z,247,njt,njt-alerts,skipped,,0,0,,,0,no NJT credentials,0
+2026-12-05T23:35:01Z,1,mta,mta-1234567s,ok,200,106838,276,1796513697,4,278,,1
+2026-12-05T23:35:01Z,1,mta,mta-ace,ok,200,66154,80,1796513695,6,142,,1
+2026-12-05T23:35:01Z,1,mta,mta-bdfm,ok,200,76986,77,1796513701,0,212,,1
+2026-12-05T23:35:01Z,1,mta,mta-g,ok,200,29924,63,1796513700,1,56,,1
+2026-12-05T23:35:01Z,1,mta,mta-jz,ok,200,24104,53,1796513700,1,48,,1
+2026-12-05T23:35:01Z,1,mta,mta-nqrw,ok,200,87681,76,1796513700,2,160,,1
+2026-12-05T23:35:01Z,1,mta,mta-l,ok,200,31748,96,1796513697,5,52,,1
+2026-12-05T23:35:01Z,1,mta,mta-si,ok,200,5515,116,1796513697,5,14,,1
+2026-12-05T23:35:01Z,1,mta,mta-alerts,ok,200,418477,112,1796512090,1612,184,,1
+2026-12-05T23:35:01Z,1,njt,njt-rail,skipped,,0,0,,,0,no NJT credentials,0
+2026-12-05T23:35:01Z,1,njt,njt-alerts,skipped,,0,0,,,0,no NJT credentials,0
