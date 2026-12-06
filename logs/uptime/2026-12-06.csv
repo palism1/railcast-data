@@ -1,0 +1,12 @@
+run_started_at,cron_lag_s,agency,feed,status,http_status,bytes,latency_ms,feed_ts,feed_age_s,entities,error,raw_stored
+2026-12-06T04:15:10Z,10,mta,mta-1234567s,ok,200,83671,237,1796530506,4,214,,1
+2026-12-06T04:15:10Z,10,mta,mta-ace,ok,200,61477,72,1796530509,2,122,,1
+2026-12-06T04:15:10Z,10,mta,mta-bdfm,ok,200,68727,131,1796530506,5,150,,1
+2026-12-06T04:15:10Z,10,mta,mta-g,ok,200,20440,105,1796530505,6,38,,1
+2026-12-06T04:15:10Z,10,mta,mta-jz,ok,200,15233,108,1796530505,6,30,,1
+2026-12-06T04:15:10Z,10,mta,mta-nqrw,ok,200,62308,67,1796530500,11,120,,1
+2026-12-06T04:15:10Z,10,mta,mta-l,ok,200,18882,169,1796530507,4,32,,1
+2026-12-06T04:15:10Z,10,mta,mta-si,ok,200,5544,112,1796530510,1,14,,1
+2026-12-06T04:15:10Z,10,mta,mta-alerts,ok,200,419080,181,1796530439,72,186,,1
+2026-12-06T04:15:10Z,10,njt,njt-rail,skipped,,0,0,,,0,no NJT credentials,0
+2026-12-06T04:15:10Z,10,njt,njt-alerts,skipped,,0,0,,,0,no NJT credentials,0
